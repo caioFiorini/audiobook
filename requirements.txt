@@ -1,0 +1,4 @@
+torch
+PyMuPDF
+TTS
+soundfile
